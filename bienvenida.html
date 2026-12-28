@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dimon Connet - Servicios Autónomos</title>
+  <link rel="stylesheet" href="css/bienvenida.css" />
+</head>
+<body>
+  <main class="screen">
+    <header class="brand-header">
+      <div class="logo-diamond" aria-hidden="true">
+        <div class="logo-diamond__inner"></div>
+      </div>
+      <h1 class="brand-title">Dimon <span class="accent">Connet</span></h1>
+      <p class="brand-subtitle">Servicios Autónomos</p>
+    </header>
+
+    <section class="hero-copy" aria-label="Propuesta de valor">
+      <h2 class="hero-headline" data-i18n="headline">Conectando personas,<br />construyendo oportunidades.</h2>
+      <p class="hero-description" data-i18n="description">
+        Plataforma mundial con asistencia de IA que te habla en tu idioma.
+        Ofrece tus servicios o encuentra lo que necesitas, en cualquier lugar del mundo.
+      </p>
+    </section>
+
+    <div class="globe-wrap" id="globe">
+      <img
+        class="globe-img"
+        src="assets/globe-americas.jpg"
+        alt="Planeta Tierra centrado en América"
+      />
+    </div>
+
+    <footer class="footer-controls">
+      <div class="selector-bar" role="group" aria-label="País, idioma y acceso">
+        <div class="country-badge">
+          <svg class="flag-uy" viewBox="0 0 27 18" aria-label="Bandera de Uruguay" id="country-flag">
+            <rect width="27" height="18" fill="#fff" />
+            <rect y="2" width="27" height="2" fill="#0038a8" />
+            <rect y="6" width="27" height="2" fill="#0038a8" />
+            <rect y="10" width="27" height="2" fill="#0038a8" />
+            <rect y="14" width="27" height="2" fill="#0038a8" />
+            <rect width="10" height="10" fill="#fff" />
+            <circle cx="5" cy="5" r="2.6" fill="#fcd116" stroke="#7c2d12" stroke-width="0.4" />
+          </svg>
+          <span id="country-name">Uruguay</span>
+        </div>
+
+        <select class="lang-select" id="lang-select" aria-label="Seleccionar idioma">
+          <option value="es" selected>Español</option>
+          <option value="en">English</option>
+          <option value="pt">Português</option>
+        </select>
+
+        <button class="cta-btn" type="button" data-i18n="btn-start">Iniciar</button>
+      </div>
+
+      <div class="footer-brand">
+        <div class="logo-diamond logo-diamond--sm" aria-hidden="true">
+          <div class="logo-diamond__inner"></div>
+        </div>
+        <span>Dimon <span class="accent">IA</span></span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/paises.js"></script>
+  <script src="js/textos-idiomas.js"></script>
+  <script src="js/bienvenida.js"></script>
+</body>
+</html>
